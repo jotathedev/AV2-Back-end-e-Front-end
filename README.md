@@ -2,6 +2,9 @@
 
 Uma aplicação web full stack simples e integrada para o **Sistema Acadêmico Simplificado**, consumindo dados de **Alunos**, **Cursos** e **Professores** diretamente de uma API REST. Este projeto foi desenvolvido como avaliação prática integrada (AV2) para as disciplinas de **Back-end Frameworks** e **Front-end Frameworks** no Centro Universitário 7 de Setembro.
 
+<img width="1919" height="920" alt="image" src="https://github.com/user-attachments/assets/b4105b55-beb7-400e-a8ef-85da8c3a2b75" />
+
+
 ## 🎯 Objetivo do Projeto
 
 O objetivo principal desta aplicação é demonstrar o fluxo completo entre back-end e front-end, construindo uma API RESTful com **Node.js e Express** (com dados armazenados em arrays de objetos em memória) e um front-end em **React + Vite** que consome os endpoints via `fetch()`, armazena no estado com `useState` + `useEffect` e renderiza os dados em cards usando `map()`.
